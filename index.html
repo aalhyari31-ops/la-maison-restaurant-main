@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR ANKARA | Premium Restoran</title>
+    <meta name="description" content="NOIR ANKARA, Ankara Çankaya'da modern Türk mutfağı ve premium bir yemek deneyimi sunar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button id="topBtn" type="button" aria-label="Sayfanın başına dön">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <header>
+        <nav aria-label="Ana navigasyon">
+            <a class="logo" href="./index.html" aria-label="NOIR ANKARA ana sayfa">NOIR <span>ANKARA</span></a>
+            <ul>
+                <li><a href="#home" data-i18n="navHome">Ana Sayfa</a></li>
+                <li><a href="#about" data-i18n="navAbout">Hakkımızda</a></li>
+                <li><a href="#menu" data-i18n="navMenu">Menü</a></li>
+                <li><a href="#gallery" data-i18n="navGallery">Galeri</a></li>
+                <li><a href="#contact" data-i18n="navContact">İletişim</a></li>
+            </ul>
+            <div class="header-actions">
+                <button class="language-toggle" type="button" aria-label="Dili değiştir"><strong class="tr-option">TR</strong><span>|</span><strong class="en-option">EN</strong></button>
+                <a href="#reservation" class="nav-btn" data-i18n="navReserve">Rezervasyon</a>
+            </div>
+            <button class="menu-icon" type="button" aria-label="Menüyü aç" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-background" aria-hidden="true">
+                <div class="hero-slide active" style="background-image:url('./image/g1.jpg')"></div>
+                <div class="hero-slide" style="background-image:url('./image/beef.jpg')"></div>
+                <div class="hero-slide" style="background-image:url('./image/g4.jpg')"></div>
+            </div>
+            <div class="hero-content">
+                <p class="small-title" data-i18n="heroKicker">ANKARA'NIN SOFRA SANATI</p>
+                <h1 data-i18n="heroTitle">Lüksün Zarif Ritmi</h1>
+                <p data-i18n="heroText">Mevsimle uyumlu lezzetler, seçkin içecekler ve Çankaya'nın sakin atmosferinde unutulmaz bir akşam.</p>
+                <div class="hero-buttons">
+                    <a href="#reservation" class="btn" data-i18n="heroReserve">Rezervasyon Yap</a>
+                    <a href="#menu" class="outline-btn" data-i18n="heroMenu">Menüyü İncele</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-image"><img src="./image/g4.jpg" alt="NOIR ANKARA mutfağında çalışan şef"></div>
+            <div class="about-content">
+                <span data-i18n="aboutKicker">Hikâyemiz</span>
+                <h2 data-i18n="aboutTitle">Olağanüstü Sofralar İçin Tutku</h2>
+                <p data-i18n="aboutText">NOIR ANKARA'da geleneksel teknikleri modern sunumlarla birleştiriyoruz. Yerel ve mevsimlik malzemeler, usta ellerde zarif bir deneyime dönüşüyor.</p>
+                <a href="#gallery" class="btn" data-i18n="aboutButton">Mekanı Keşfet</a>
+            </div>
+        </section>
+
+        <section class="menu" id="menu">
+            <div class="section-title">
+                <span data-i18n="menuKicker">Şefin Seçkisi</span>
+                <h2 data-i18n="menuTitle">Menü</h2>
+            </div>
+
+            <div class="smart-guest-bar" aria-label="Misafir araçları">
+                <button type="button" class="guest-action" data-modal="wifi-modal"><i class="fa-solid fa-wifi"></i><span data-i18n="wifi">Wi-Fi</span></button>
+                <a type="button" class="guest-action" id="google-review-link" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google"></i><span data-i18n="reviews">Google Yorumları</span></a>
+                <button type="button" class="guest-action" data-modal="management-modal"><i class="fa-brands fa-whatsapp"></i><span data-i18n="management">Yönetime Yaz</span></button>
+            </div>
+
+            <div class="menu-filters" aria-label="Menü kategorileri"></div>
+            <div class="food-container" id="food-container"></div>
+            <div class="menu-legal">
+                <p data-i18n="kdvNotice">Tüm fiyatlara KDV dahildir · Kuver veya servis ücreti alınmamaktadır.</p>
+                <p id="last-updated"></p>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="section-title"><span data-i18n="galleryKicker">Mekânımız</span><h2 data-i18n="galleryTitle">Galeriden Kareler</h2></div>
+            <div class="gallery-grid">
+                <img src="./image/g1.jpg" alt="NOIR ANKARA restoran içi">
+                <img src="./image/g2.jpg" alt="Zarif masa düzeni">
+                <img src="./image/g3.jpg" alt="NOIR ANKARA masa düzeni">
+                <img src="./image/g4.jpg" alt="Şefin servis anı">
+                <img src="./image/beef.jpg" alt="Dana bonfile sunumu">
+                <img src="./image/deasert.jpg" alt="Belçika çikolatalı tatlı">
+            </div>
+        </section>
+
+        <section class="features" id="why-us">
+            <div class="section-title"><span data-i18n="whyKicker">Neden NOIR ANKARA</span><h2 data-i18n="whyTitle">Seçkin Bir Deneyim</h2></div>
+            <div class="feature-container">
+                <div class="feature-card"><i class="fa-solid fa-utensils"></i><h3 data-i18n="whyOneTitle">Usta Şefler</h3><p data-i18n="whyOneText">Her tabakta teknik ustalık ve yaratıcı bir yaklaşım.</p></div>
+                <div class="feature-card"><i class="fa-solid fa-wine-glass"></i><h3 data-i18n="whyTwoTitle">Zarif Atmosfer</h3><p data-i18n="whyTwoText">Özenle tasarlanmış mekan ve kusursuz servis.</p></div>
+                <div class="feature-card"><i class="fa-solid fa-star"></i><h3 data-i18n="whyThreeTitle">Seçkin Malzemeler</h3><p data-i18n="whyThreeText">Mevsiminde, taze ve özenle seçilmiş ürünler.</p></div>
+            </div>
+        </section>
+
+        <section class="reviews" id="testimonials">
+            <div class="section-title"><span data-i18n="reviewsKicker">Misafir Notları</span><h2 data-i18n="reviewsTitle">Sizden Gelenler</h2></div>
+            <div class="review-container">
+                <div class="review-card"><p>"Başından sonuna kusursuz bir akşam yemeği deneyimi."</p><h3>Elif</h3></div>
+                <div class="review-card"><p>"Modern sunumlar, sıcak servis ve Ankara'nın en zarif atmosferlerinden biri."</p><h3>Mert</h3></div>
+                <div class="review-card"><p>"Özenli servis ve unutulmaz lezzetler. Her detayı düşündürmüş."</p><h3>Zeynep</h3></div>
+            </div>
+        </section>
+
+        <section class="reservation" id="reservation">
+            <div class="section-title"><span data-i18n="reservationKicker">Hemen Ayırın</span><h2 data-i18n="reservationTitle">Rezervasyon Oluştur</h2></div>
+            <form id="reservation-form">
+                <input type="text" name="name" placeholder="Adınız ve soyadınız" data-i18n-placeholder="nameSurname" required>
+                <input type="email" name="email" placeholder="E-posta adresiniz" data-i18n-placeholder="emailAddress" required>
+                <input type="tel" name="phone" placeholder="Telefon numaranız" data-i18n-placeholder="phoneNumber" required>
+                <input type="number" name="guests" placeholder="Misafir sayısı" data-i18n-placeholder="guestCount" min="1" max="20" required>
+                <input type="date" name="date" aria-label="Rezervasyon tarihi" required>
+                <textarea name="request" placeholder="Özel istekleriniz" data-i18n-placeholder="specialRequests"></textarea>
+                <button class="btn" type="submit" data-i18n="submitReservation">Rezervasyon Talebi Gönder</button>
+                <a class="btn whatsapp-reservation" id="whatsapp-reservation" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="whatsappReservation">WhatsApp ile Rezervasyon</span></a>
+                <p class="form-confirmation" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="section-title"><span data-i18n="contactKicker">İletişim</span><h2 data-i18n="contactTitle">Bizi Ziyaret Edin</h2></div>
+            <div class="contact-content">
+                <div class="contact-box">
+                    <p><i class="fa-solid fa-location-dot"></i><span id="contact-address"></span></p>
+                    <p><i class="fa-solid fa-phone"></i><a id="contact-phone" href="tel:+903124440185"></a></p>
+                    <p><i class="fa-solid fa-envelope"></i><a id="contact-email" href="mailto:rezervasyon@noirankara.com"></a></p>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <input type="text" name="name" placeholder="Adınız" data-i18n-placeholder="yourName" required>
+                    <input type="email" name="email" placeholder="E-posta adresiniz" data-i18n-placeholder="emailAddress" required>
+                    <textarea name="message" placeholder="Mesajınız" data-i18n-placeholder="yourMessage" required></textarea>
+                    <button class="btn" type="submit" data-i18n="sendMessage">Mesaj Gönder</button>
+                    <p class="form-confirmation" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+            <div class="map-wrap"><iframe id="google-map" title="NOIR ANKARA Google Harita" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </section>
+    </main>
+
+    <a id="floating-whatsapp" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <footer id="site-footer">
+        <h2>NOIR ANKARA</h2>
+        <p class="legal" data-i18n="kdvNotice">Tüm fiyatlara KDV dahildir · Kuver veya servis ücreti alınmamaktadır.</p>
+        <p class="footer-update" id="footer-last-updated"></p>
+        <p><a class="footer-link" href="./a4.html" data-i18n="a4Link">A4 Fiyat Listesi (PDF)</a></p>
+        <p><a class="credit" href="https://antoniobishik.com" target="_blank" rel="noopener noreferrer">Crafted by ArchEx</a></p>
+        <p><span data-i18n="copyright">Tüm hakları saklıdır</span>. © <span id="footer-year"></span> NOIR ANKARA.</p>
+    </footer>
+
+    <footer id="qr-footer" class="qr-footer" hidden>
+        <a href="./index.html" class="outline-btn" data-i18n="fullWebsite">Tam Web Sitesi</a>
+        <p class="qr-update"></p>
+        <p data-i18n="kdvNotice">Tüm fiyatlara KDV dahildir · Kuver veya servis ücreti alınmamaktadır.</p>
+    </footer>
+
+    <div class="modal" id="wifi-modal" role="dialog" aria-modal="true" aria-labelledby="wifi-title" hidden>
+        <div class="modal-card">
+            <button class="modal-close" type="button" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+            <h2 id="wifi-title" data-i18n="wifiTitle">Wi-Fi Bağlantısı</h2>
+            <p><strong data-i18n="networkName">Ağ adı</strong>: <span id="wifi-name"></span></p>
+            <p><strong data-i18n="password">Şifre</strong>: <span id="wifi-password"></span></p>
+            <button id="copy-wifi" class="btn" type="button" data-i18n="copyPassword">Şifreyi Kopyala</button>
+            <p class="modal-status" role="status"></p>
+        </div>
+    </div>
+
+    <div class="modal" id="management-modal" role="dialog" aria-modal="true" aria-labelledby="management-title" hidden>
+        <div class="modal-card">
+            <button class="modal-close" type="button" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+            <h2 id="management-title" data-i18n="managementTitle">Yönetim ile İletişim</h2>
+            <p data-i18n="managementText">Özel görüşünüzü doğrudan yönetim ekibine WhatsApp üzerinden gönderebilirsiniz.</p>
+            <textarea id="complaint-message" placeholder="Mesajınızı yazın" data-i18n-placeholder="complaintPlaceholder"></textarea>
+            <a id="complaint-whatsapp" class="btn" target="_blank" rel="noopener noreferrer" data-i18n="sendToManagement">Yönetim WhatsApp'a Gönder</a>
+        </div>
+    </div>
+
+    <script src="./js/menu.js"></script>
+</body>
+</html>
